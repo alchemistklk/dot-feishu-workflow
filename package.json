@@ -1,8 +1,0 @@
-{
-  "name": "dot-feishu-workflow",
-  "version": "0.1.0",
-  "private": true,
-  "engines": { "node": ">=22" },
-  "scripts": { "test": "python3 -B -m unittest discover -s tests -v" },
-  "dependencies": { "@larksuite/cli": "1.0.99" }
-}
